@@ -7,10 +7,10 @@
 
 Tại đây, mình lưu lại các lời giải cho các bài tập thuật toán trong quá trình luyện tập của mình trên nhiều nền tảng khác nhau.
 
++ OLP'26 Chuyên Tin: **1st Prize** 🥇 **(#3)**
 + ICPC'26 Northern Vietnam: **Silver** 🥈 **(#18)**
 + ICPC'26 National Vietnam: **Co-Bronze** 🥉 **(#30)**
-+ ICPC'26 Regional DaNang: ??? **(#39)**
-+ OLP'26 Chuyên Tin: **1st Prize** 🥇 **(#3)**
++ ICPC'26 Regional DaNang: **Co-Bronze** 🥉 **(#39)**
 
 ---
 

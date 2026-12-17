@@ -101,18 +101,14 @@ void MaxMin(){
 // fuck
 
 void MinMax(){
-	vector<edge> tmp;
-	fo(u, 1, n) for(auto &[v, w] : g[u]) if(u < v) tmp.push_back({u, v, w});
-	sort(all(tmp), [](edge &e1, edge &e2){
-		return e1.w < e2.w;
-	});
 	vector<int> cnt(n + 1, 0), ans(n + 1);
 	fo(u, 1, n){
 		dsu[u] = u;
 		if(id[u]) cnt[u] = 1;
 	}
-	for(auto &[u, v, w] : tmp){
+	for(auto &[u, v, w] : edges){
 		u = find(u); v = find(v);
+		if(u == v) continue;
 		if(cnt[u] == 1 and id[v]) ans[id[u]] = id[v];
 		if(cnt[v] == 1 and id[u]) ans[id[v]] = id[u];
 		if(id[u] < id[v]) swap(u, v);
